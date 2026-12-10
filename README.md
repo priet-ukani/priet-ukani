@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B6B88&height=190&section=header&text=Priet%20Ukani&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20Distributed%20Systems&descAlignY=60&descSize=16" width="100%" alt="Priet Ukani — Software Engineer">
+<!-- Profile banner is hosted in this repository to avoid third-party image failures. -->
+<img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/profile-banner.svg" width="100%" alt="Priet Ukani — Software Engineer">
 
 ### 👋 Hi, I'm Priet!
 
