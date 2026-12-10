@@ -66,7 +66,7 @@ I like projects that make me understand a system more deeply — whether that's 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗄️ <a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></h3>
+      <p><strong>🗄️ <a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></strong></p>
       <sub>Python · Flask · Distributed Systems</sub>
       <p>A GFS-inspired master / chunk-server file system focused on replication, consistency, and recovery.</p>
       <ul>
@@ -76,7 +76,7 @@ I like projects that make me understand a system more deeply — whether that's 
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>📍 <a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></h3>
+      <p><strong>📍 <a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></strong></p>
       <sub>Python · PyTorch · DINOv2 · CNNs · Transformers</sub>
       <p>A computer-vision pipeline to estimate the location and camera orientation of images from 15 IIIT Hyderabad campus regions.</p>
       <ul>
@@ -88,7 +88,7 @@ I like projects that make me understand a system more deeply — whether that's 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/priet-ukani/CFLens">CFLens</a></h3>
+      <p><strong>📊 <a href="https://github.com/priet-ukani/CFLens">CFLens</a></strong></p>
       <sub>React · D3.js · Python · Codeforces API</sub>
       <p>An interactive analytics suite for exploring competitive-programming performance and contest data.</p>
       <ul>
@@ -98,7 +98,7 @@ I like projects that make me understand a system more deeply — whether that's 
       <p><a href="https://youtu.be/XUV7kDNnT7Q">Watch the project demo ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></h3>
+      <p><strong>⚙️ <a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></strong></p>
       <sub>C · RISC-V · Operating Systems</sub>
       <p>Kernel-level extensions to the xv6 educational operating system.</p>
       <ul>
