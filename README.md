@@ -29,35 +29,30 @@ I'm a Computer Science student at **IIIT Hyderabad**, interested in the engineer
 
 ## 02 / Where I've worked
 
-<table>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="104" alt="Uber">
-    </td>
-    <td valign="middle">
-      **Software Engineering Intern** · July 2026 – Present
+<p>
+  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="76" alt="Uber" />
+  <br>
+  <strong>Software Engineering Intern</strong> · July 2026 – Present
+  <br>
+  <sub>Go · Kafka · Flink · Redis</sub>
+</p>
 
-      <sub>Go · Kafka · Flink · Redis</sub>
+- Contributed to a real-time location-event pipeline processing approximately **89 million events per day** at **under 50 ms latency**.
+- Worked on deduplication and messaging mechanisms supporting **99.99% exactly-once delivery**.
+- Helped reduce manual courier-to-customer calls by **30%**.
 
-      - Contributed to a real-time location-event pipeline processing approximately **89 million events per day** at **under 50 ms latency**.
-      - Worked on deduplication and messaging mechanisms supporting **99.99% exactly-once delivery**.
-      - Helped reduce manual courier-to-customer calls by **30%**.
-    </td>
-  </tr>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="104" alt="Stripe">
-    </td>
-    <td valign="middle">
-      **Software Engineering Intern** · May 2026 – July 2026
+---
 
-      <sub>Backend Engineering · Accounting Database · Reliability</sub>
+<p>
+  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="86" alt="Stripe" />
+  <br>
+  <strong>Software Engineering Intern</strong> · May 2026 – July 2026
+  <br>
+  <sub>Backend Engineering · Accounting Database · Reliability</sub>
+</p>
 
-      - Developed an automated **Point-in-Time Recovery (PITR)** tool for the accounting ledger.
-      - Enabled targeted restoration of corrupted records and reduced recovery time from hours to **under 10 minutes**.
-    </td>
-  </tr>
-</table>
+- Developed an automated **Point-in-Time Recovery (PITR)** tool for the accounting ledger.
+- Enabled targeted restoration of corrupted records and reduced recovery time from hours to **under 10 minutes**.
 
 ## 03 / Things I've built
 
