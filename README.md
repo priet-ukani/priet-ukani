@@ -32,28 +32,35 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 
 ## 💼 Experience
 
-<p>
-  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="76" alt="Uber" />
-  &nbsp;&nbsp; <strong>Software Engineering Intern</strong>
-  <sub> · July 2026 – Present</sub><br>
-  <sub>Go · Kafka · Flink · Redis</sub>
-</p>
-
-- Contributed to a real-time location-event pipeline processing approximately **89 million events per day** at **under 50 ms latency**.
-- Worked on deduplication and messaging mechanisms supporting **99.99% exactly-once delivery**.
-- Helped reduce manual courier-to-customer calls by **30%**.
-
----
-
-<p>
-  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="92" alt="Stripe" />
-  &nbsp;&nbsp; <strong>Software Engineering Intern</strong>
-  <sub> · May 2026 – July 2026</sub><br>
-  <sub>Backend Engineering · Accounting Database · Reliability</sub>
-</p>
-
-- Developed an automated **Point-in-Time Recovery (PITR)** tool for the accounting ledger.
-- Enabled targeted restoration of corrupted records and reduced recovery time from hours to **under 10 minutes**.
+<table>
+  <tr>
+    <td width="155" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="112" alt="Uber" />
+    </td>
+    <td valign="middle">
+      <strong>Software Engineering Intern</strong><br/>
+      <sub>July 2026 – Present &nbsp;·&nbsp; Go · Kafka · Flink · Redis</sub>
+      <ul>
+        <li>Contributed to a real-time location-event pipeline processing approximately <strong>89 million events per day</strong> at <strong>under 50 ms latency</strong>.</li>
+        <li>Worked on deduplication and messaging mechanisms supporting <strong>99.99% exactly-once delivery</strong>.</li>
+        <li>Helped reduce manual courier-to-customer calls by <strong>30%</strong>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="155" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="112" alt="Stripe" />
+    </td>
+    <td valign="middle">
+      <strong>Software Engineering Intern</strong><br/>
+      <sub>May 2026 – July 2026 &nbsp;·&nbsp; Backend Engineering · Accounting Database · Reliability</sub>
+      <ul>
+        <li>Developed an automated <strong>Point-in-Time Recovery (PITR)</strong> tool for the accounting ledger.</li>
+        <li>Enabled targeted restoration of corrupted records and reduced recovery time from hours to <strong>under 10 minutes</strong>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
