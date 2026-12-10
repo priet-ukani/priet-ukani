@@ -1,113 +1,176 @@
 <div align="center">
 
-# Priet Ukani
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B6B88&height=190&section=header&text=Priet%20Ukani&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20Distributed%20Systems&descAlignY=60&descSize=16" width="100%" alt="Priet Ukani — Software Engineer">
 
-**Software Engineer · Backend Systems · Distributed Computing**
+### 👋 Hi, I'm Priet!
 
-B.Tech + M.S. in Computer Science · IIIT Hyderabad · Class of 2027
+**B.Tech + M.S. in Computer Science @ IIIT Hyderabad** · Class of 2027 · **CGPA: 9.29/10**
 
-[Email](mailto:prietukani29@gmail.com) &nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/prietukani/) &nbsp;·&nbsp;
-[GitHub](https://github.com/priet-ukani) &nbsp;·&nbsp;
-[Codeforces](https://codeforces.com/profile/prietukani)
+<p>
+  <a href="mailto:prietukani29@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/prietukani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://codeforces.com/profile/prietukani"><img src="https://img.shields.io/badge/Codeforces-Candidate%20Master%20%7C%201906-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://github.com/priet-ukani"><img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=priet-ukani&style=flat-square&color=243B55&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
 
 ---
 
-## Profile
+## 🧭 About Me
 
-I like understanding how systems work under the hood and building software that is **scalable, reliable, and useful**. My interests span backend engineering, distributed systems, storage, machine learning, and algorithmic problem-solving.
+I enjoy building **reliable backend systems, distributed infrastructure, and data-intensive applications**. My experience spans production engineering internships, systems projects, machine learning, and competitive programming.
 
-- **Education:** B.Tech + M.S. in CSE, IIIT Hyderabad · graduating July 2027
-- **CGPA:** 9.29 / 10
-- **Experience:** Software Engineering internships at Uber and Stripe
-- **Competitive programming:** ACM-ICPC Regionalist (AIR 83) · Codeforces Candidate Master (1906)
+- 🎓 Pursuing **B.Tech + M.S. in CSE** at IIIT Hyderabad, graduating **July 2027**.
+- 💻 Software Engineering intern experience at **Uber** and **Stripe**.
+- 🏅 **ACM-ICPC Regionalist — All India Rank 83** · **Codeforces Candidate Master — 1906**.
+- 👨‍🏫 Teaching Assistant / mentor for **Computer Programming** and **Data Structures & Algorithms**.
+- 🔍 Interested in distributed systems, backend engineering, storage, performance, and applied machine learning.
 
-## Experience
+## 💼 Experience
 
-### Uber · Software Engineering Intern
-<sub>Go · Kafka · Flink · Redis</sub>
+<table>
+  <tr>
+    <td width="22%" valign="top">
+      <h3>Uber</h3>
+      <strong>Software Engineering Intern</strong><br>
+      <sub>Go · Kafka · Flink · Redis</sub>
+    </td>
+    <td valign="top">
+      Contributed to a real-time location-event processing pipeline handling approximately <strong>89 million events per day</strong> with <strong>under 50 ms latency</strong>. Worked on deduplication and messaging mechanisms supporting <strong>99.99% exactly-once delivery</strong> and helping reduce manual courier-to-customer calls by <strong>30%</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="22%" valign="top">
+      <h3>Stripe</h3>
+      <strong>Software Engineering Intern</strong><br>
+      <sub>Backend · Databases · Reliability</sub>
+    </td>
+    <td valign="top">
+      Developed an automated <strong>Point-in-Time Recovery (PITR)</strong> tool for the accounting ledger, enabling targeted restoration of corrupted records and reducing recovery time from hours to <strong>under 10 minutes</strong>.
+    </td>
+  </tr>
+</table>
 
-Worked on a real-time location-event processing pipeline handling approximately **89 million events per day** at **under 50 ms latency**. Contributed to deduplication and messaging mechanisms supporting **99.99% exactly-once delivery** and helping reduce manual courier-to-customer calls by **30%**.
-
-### Stripe · Software Engineering Intern
-<sub>Backend Engineering · Databases · Reliability</sub>
-
-Developed a **Point-in-Time Recovery (PITR)** tool for the accounting ledger, enabling targeted restoration of corrupted records and reducing recovery time from hours to **under 10 minutes**.
-
-## Selected Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></h3>
+      <h3>🗄️ <a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></h3>
       <sub>Python · Flask · Distributed Systems</sub>
-      <p>A GFS-inspired distributed file system built around a master and chunk-server architecture.</p>
+      <p>A GFS-inspired, master/chunk-server file system focused on replication, consistency, and recovery.</p>
       <ul>
-        <li>Chunk-based storage with configurable replication.</li>
-        <li>Heartbeat-based server monitoring and primary leases for coordinated writes.</li>
-        <li>Persistent state and request-ID deduplication for idempotent record append.</li>
+        <li>64 KB chunk-based storage with configurable replication.</li>
+        <li>Chunk-server registration and heartbeat-based health monitoring.</li>
+        <li>Primary leases for coordinated writes.</li>
+        <li>Persistent metadata / operation logs and idempotent <code>RecordAppend</code> using unique request IDs to suppress retries.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></h3>
+      <h3>📍 <a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></h3>
       <sub>Python · PyTorch · DINOv2 · CNNs · Transformers</sub>
-      <p>A computer-vision pipeline to estimate the location and camera orientation of images from 15 IIIT Hyderabad campus regions.</p>
+      <p>A multi-task computer-vision pipeline that localizes images captured across <strong>15 regions</strong> of the IIIT Hyderabad campus.</p>
       <ul>
-        <li>Predicts latitude, longitude, orientation, and region.</li>
-        <li>Explores DINOv2 embeddings, CNN / Transformer backbones, and image augmentation.</li>
-        <li>Reported: 97%+ region accuracy and under 20° angular error.</li>
+        <li>Predicts latitude, longitude, camera orientation, and region ID.</li>
+        <li>Experiments with DINOv2 embeddings and CNN / Transformer backbones.</li>
+        <li>Uses MixUp, CutMix, and perspective-based augmentation.</li>
+        <li>Reported results: <strong>over 97% region accuracy</strong> and <strong>under 20° angular error</strong>.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/priet-ukani/CFLens">CFLens</a></h3>
+      <h3>📊 <a href="https://github.com/priet-ukani/CFLens">CFLens — See beyond the Code</a></h3>
       <sub>React · D3.js · Python · Codeforces API</sub>
-      <p>An interactive analytics suite for exploring competitive-programming performance and contest data.</p>
+      <p>An interactive analytics and visualization suite for exploring competitive-programming data.</p>
       <ul>
-        <li>Rating histories, user comparisons, and contest visualizations.</li>
-        <li>Problem-tag distributions, submission heatmaps, and geographic insights.</li>
+        <li>Visualizes rating journeys, contest performance, and user comparisons.</li>
+        <li>Explores problem-tag distributions, submission heatmaps, and contest statistics.</li>
+        <li>Includes geographic and time-series visualizations.</li>
       </ul>
-      <p><a href="https://youtu.be/XUV7kDNnT7Q">View project demo ↗</a></p>
+      <p>🎬 <a href="https://youtu.be/XUV7kDNnT7Q">Watch project demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></h3>
+      <h3>⚙️ <a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></h3>
       <sub>C · RISC-V · Operating Systems</sub>
-      <p>Kernel-level extensions to the xv6 educational operating system.</p>
+      <p>Extended the educational xv6 operating system with kernel-level features and scheduling policies.</p>
       <ul>
-        <li>Implemented <code>getreadcount</code>, <code>sigalarm</code>, and <code>sigreturn</code> system calls.</li>
-        <li>Added FCFS and MLFQ scheduling with priority aging.</li>
+        <li>Added <code>getreadcount</code>, <code>sigalarm</code>, and <code>sigreturn</code> system calls.</li>
+        <li>Implemented FCFS and Multi-Level Feedback Queue scheduling.</li>
+        <li>Added priority aging to reduce starvation and benchmarked scheduler behavior.</li>
       </ul>
     </td>
   </tr>
 </table>
 
-**More projects:** [Network File System](https://github.com/priet-ukani/NetworkFileSystem) · [C Shell](https://github.com/priet-ukani/C-Shell) · [Indian Language Sentence Completion](https://github.com/priet-ukani/Indian-Language-Sentence-Completion)
+<p align="center">
+  <strong>🧩 More projects</strong><br>
+  <a href="https://github.com/priet-ukani/NetworkFileSystem">Network File System</a> &nbsp;·&nbsp;
+  <a href="https://github.com/priet-ukani/C-Shell">C Shell</a> &nbsp;·&nbsp;
+  <a href="https://github.com/priet-ukani/Indian-Language-Sentence-Completion">Indian Language Sentence Completion</a>
+</p>
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-| Area | Technologies |
+**Languages**
+
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C">
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL">
+
+**Backend & Distributed Systems**
+
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka">
+<img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=flat&logo=apacheflink&logoColor=white" alt="Flink">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" alt="REST APIs">
+
+**Machine Learning & Visualization**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3.js&logoColor=white" alt="D3.js">
+
+**Tools & Platforms**
+
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+
+## 🏆 Achievements & Education
+
+| | |
 |---|---|
-| **Languages** | C, C++, Go, Python, JavaScript, SQL |
-| **Backend & Data** | Kafka, Flink, Redis, Flask, REST APIs |
-| **Machine Learning** | PyTorch, OpenCV, CNNs, Transformers |
-| **Frontend & Visualization** | React, D3.js |
-| **Systems & Tools** | Linux, RISC-V, Docker, Git |
+| 🥇 **ACM-ICPC 2024–25** | Regionalist · All India Rank **83** |
+| 💡 **Codeforces** | Candidate Master · **1906** rating |
+| 🎓 **Dean's List** | Top **5%** of the batch |
+| 🏫 **IIIT Hyderabad** | B.Tech + M.S. in CSE · 2022–2027 · **9.29/10 CGPA** |
 
-## Education & Recognition
+## 📈 GitHub Activity
 
-**International Institute of Information Technology, Hyderabad**  
-B.Tech + M.S. in Computer Science and Engineering · 2022–2027  
-CGPA: **9.29 / 10** · Dean's List (Top 5% of batch)
+<div align="center">
 
-- **ACM-ICPC 2024–25 Regionalist** — All India Rank 83.
-- **Codeforces Candidate Master** — rating 1906.
-- **Teaching Assistant** — Computer Programming and Data Structures & Algorithms.
+<img src="https://github-profile-trophy.vercel.app/?username=priet-ukani&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub profile trophies">
+
+</div>
 
 ---
 
 <div align="center">
-  <sub>Interested in building dependable systems and solving hard engineering problems.</sub>
+
+### 🤝 Let's connect
+
+Building systems, learning continuously, and enjoying the details that make software reliable.
+
+[![Email](https://img.shields.io/badge/Email-prietukani29%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:prietukani29@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-prietukani-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prietukani/)
+
 </div>
