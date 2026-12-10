@@ -32,28 +32,28 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 
 ## 💼 Experience
 
-<table>
-  <tr>
-    <td width="22%" valign="top">
-      <h3>Uber</h3>
-      <strong>Software Engineering Intern</strong><br>
-      <sub>Go · Kafka · Flink · Redis</sub>
-    </td>
-    <td valign="top">
-      Contributed to a real-time location-event processing pipeline handling approximately <strong>89 million events per day</strong> with <strong>under 50 ms latency</strong>. Worked on deduplication and messaging mechanisms supporting <strong>99.99% exactly-once delivery</strong> and helping reduce manual courier-to-customer calls by <strong>30%</strong>.
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top">
-      <h3>Stripe</h3>
-      <strong>Software Engineering Intern</strong><br>
-      <sub>Backend · Databases · Reliability</sub>
-    </td>
-    <td valign="top">
-      Developed an automated <strong>Point-in-Time Recovery (PITR)</strong> tool for the accounting ledger, enabling targeted restoration of corrupted records and reducing recovery time from hours to <strong>under 10 minutes</strong>.
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="76" alt="Uber" />
+  &nbsp;&nbsp; <strong>Software Engineering Intern</strong>
+  <sub> · July 2026 – Present</sub><br>
+  <sub>Go · Kafka · Flink · Redis</sub>
+</p>
+
+- Contributed to a real-time location-event pipeline processing approximately **89 million events per day** at **under 50 ms latency**.
+- Worked on deduplication and messaging mechanisms supporting **99.99% exactly-once delivery**.
+- Helped reduce manual courier-to-customer calls by **30%**.
+
+---
+
+<p>
+  <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="92" alt="Stripe" />
+  &nbsp;&nbsp; <strong>Software Engineering Intern</strong>
+  <sub> · May 2026 – July 2026</sub><br>
+  <sub>Backend Engineering · Accounting Database · Reliability</sub>
+</p>
+
+- Developed an automated **Point-in-Time Recovery (PITR)** tool for the accounting ledger.
+- Enabled targeted restoration of corrupted records and reduced recovery time from hours to **under 10 minutes**.
 
 ## 🚀 Featured Projects
 
