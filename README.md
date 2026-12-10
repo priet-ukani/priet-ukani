@@ -34,12 +34,12 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 
 <table>
   <tr>
-    <td width="155" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" width="112" alt="Uber" />
+    <td width="145" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/uber-wordmark.svg" height="32" alt="Uber" />
     </td>
     <td valign="middle">
-      <strong>Software Engineering Intern</strong><br/>
-      <sub>July 2026 – Present &nbsp;·&nbsp; Go · Kafka · Flink · Redis</sub>
+      <strong>Software Engineering Intern</strong> · July 2026 – Present<br>
+      <strong>Technologies:</strong> Go · Kafka · Flink · Redis
       <ul>
         <li>Contributed to a real-time location-event pipeline processing approximately <strong>89 million events per day</strong> at <strong>under 50 ms latency</strong>.</li>
         <li>Worked on deduplication and messaging mechanisms supporting <strong>99.99% exactly-once delivery</strong>.</li>
@@ -48,12 +48,12 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
     </td>
   </tr>
   <tr>
-    <td width="155" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" width="112" alt="Stripe" />
+    <td width="145" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/priet-ukani/priet-ukani/main/assets/stripe-wordmark.svg" height="32" alt="Stripe" />
     </td>
     <td valign="middle">
-      <strong>Software Engineering Intern</strong><br/>
-      <sub>May 2026 – July 2026 &nbsp;·&nbsp; Backend Engineering · Accounting Database · Reliability</sub>
+      <strong>Software Engineering Intern</strong> · May 2026 – July 2026<br>
+      <strong>Focus:</strong> Backend Engineering · Accounting Database · Reliability
       <ul>
         <li>Developed an automated <strong>Point-in-Time Recovery (PITR)</strong> tool for the accounting ledger.</li>
         <li>Enabled targeted restoration of corrupted records and reduced recovery time from hours to <strong>under 10 minutes</strong>.</li>
@@ -67,8 +67,8 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗄️ <a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></h3>
-      <sub>Python · Flask · Distributed Systems</sub>
+      <p><strong>🗄️ <a href="https://github.com/priet-ukani/GoogleFileSystem">Google File System</a></strong></p>
+      <p><strong>Stack:</strong> Python · Flask · Distributed Systems</p>
       <p>A GFS-inspired, master/chunk-server file system focused on replication, consistency, and recovery.</p>
       <ul>
         <li>64 KB chunk-based storage with configurable replication.</li>
@@ -78,8 +78,8 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>📍 <a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></h3>
-      <sub>Python · PyTorch · DINOv2 · CNNs · Transformers</sub>
+      <p><strong>📍 <a href="https://github.com/priet-ukani/Campus-Image-Locator">Campus Image Locator</a></strong></p>
+      <p><strong>Stack:</strong> Python · PyTorch · DINOv2 · CNNs · Transformers</p>
       <p>A multi-task computer-vision pipeline that localizes images captured across <strong>15 regions</strong> of the IIIT Hyderabad campus.</p>
       <ul>
         <li>Predicts latitude, longitude, camera orientation, and region ID.</li>
@@ -91,8 +91,8 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/priet-ukani/CFLens">CFLens — See beyond the Code</a></h3>
-      <sub>React · D3.js · Python · Codeforces API</sub>
+      <p><strong>📊 <a href="https://github.com/priet-ukani/CFLens">CFLens — See beyond the Code</a></strong></p>
+      <p><strong>Stack:</strong> React · D3.js · Python · Codeforces API</p>
       <p>An interactive analytics and visualization suite for exploring competitive-programming data.</p>
       <ul>
         <li>Visualizes rating journeys, contest performance, and user comparisons.</li>
@@ -102,8 +102,8 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
       <p>🎬 <a href="https://youtu.be/XUV7kDNnT7Q">Watch project demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></h3>
-      <sub>C · RISC-V · Operating Systems</sub>
+      <p><strong>⚙️ <a href="https://github.com/priet-ukani/XV6-Enhanced">XV6 Enhanced</a></strong></p>
+      <p><strong>Stack:</strong> C · RISC-V · Operating Systems</p>
       <p>Extended the educational xv6 operating system with kernel-level features and scheduling policies.</p>
       <ul>
         <li>Added <code>getreadcount</code>, <code>sigalarm</code>, and <code>sigreturn</code> system calls.</li>
@@ -123,35 +123,17 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 
 ## 🛠️ Technical Skills
 
-**Languages**
+**Languages**  
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL">
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL">
+**Backend & Distributed Systems**  
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka"> <img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=flat&logo=apacheflink&logoColor=white" alt="Flink"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" alt="REST APIs">
 
-**Backend & Distributed Systems**
+**Machine Learning & Visualization**  
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3.js&logoColor=white" alt="D3.js">
 
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka">
-<img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=flat&logo=apacheflink&logoColor=white" alt="Flink">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask">
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" alt="REST APIs">
-
-**Machine Learning & Visualization**
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3.js&logoColor=white" alt="D3.js">
-
-**Tools & Platforms**
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+**Tools & Platforms**  
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
 
 ## 🏆 Achievements & Education
 
@@ -174,7 +156,7 @@ I enjoy building **reliable backend systems, distributed infrastructure, and dat
 
 <div align="center">
 
-### 🤝 Let's connect
+## 🤝 Let's Connect
 
 Building systems, learning continuously, and enjoying the details that make software reliable.
 
